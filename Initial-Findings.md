@@ -72,7 +72,7 @@ It’s interesting to note that the modifications being made in these examples a
 # Next steps
 I have several ideas about new tests I’d like to run:
 
-1. I'm in the process of creating self-replicating code that will procreate and compete with other offspring for limited resources, etc. to see if that type of environment changes the nature of what random mutation and selection can do.  See issue #11 for more detail.
+1. I'm in the process of creating self-replicating code that will procreate and compete with other offspring for limited resources, etc. to see if that type of environment changes the nature of what random mutation and selection can do.  See [issue #11](https://github.com/rcronk/mutate/issues/11) for more detail.
 
 1. I would also like to perform more advanced grammar tests on the english test to see if the English sentence information content or validity could be preserved.
 
