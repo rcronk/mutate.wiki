@@ -11,6 +11,8 @@ Mathematically this makes complete sense.  There is practically an infinite numb
 
 Note that I’m not trying to simulate any biological processes here. I’m just testing the informational premises underlying mutation and selection and have tried to pick the simplest examples to demonstrate these mechanisms' true nature.  The examples below use a program that visually shows the differences between files - often called a diff program. Programmers use these to see what has changed over time in a program.
 
+There are roughly 35 to 40 different 8-bit characters used in the program examples below.  In biology, 4 different base pairs combine in triplets to map to one of 20 amino acids that link together to create proteins.  My characters use 8 bits, 256 possible combinations, so I'm using a subset of the total possible characters.  The 4-base triplets have 64 possible combinations which redundantly map to one of 20 amino acids.  So the mechanics are similar but not identical in scale between bases/bits and triplets mapped to characters/amino acids to make up programs/proteins.
+
 # Hello World - untested
 ![Hello World - untested](https://fxzexa-bn1305.files.1drv.com/y4m1776RN9yrkmFWlnQPetiPoGnF7I8wKu8HvQmkB5O17bT9BU5y9tL3nutgfo9rEJP5k8Lw7rmA8m48Z_oyT82W6O-HzqDNX8FA1vvH5lwTrq4aQIBcww3F_VV3j9W7uJkcExmyD22R8pH7gaWoC8uxbEhmJgPwbSSiNqE8MHkbozcYdevRrbrixiyoXg225LU3bhutW4zgiGpk19nJe6LCg?width=1177&height=365&cropmode=none)
 
